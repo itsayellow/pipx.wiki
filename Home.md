@@ -7,6 +7,11 @@ Welcome to the itsayellow's pipx wiki!
 * [Deploy docs: GitHub Action triggered by release #333](https://github.com/pipxproject/pipx/issues/333)
 * [Installing VCS URL should not use `--editable` option #438](https://github.com/pipxproject/pipx/issues/438)
 * [`pipx run` crashes if .cache venv has link to non-existent python interpreter #449](https://github.com/pipxproject/pipx/issues/449)
+* [Uninstall injected package #67](https://github.com/pipxproject/pipx/issues/67)
+* ['reinstall-all' should also reinstall shared libraries #424](https://github.com/pipxproject/pipx/issues/424)
+* [add isort to lint tests #257](https://github.com/pipxproject/pipx/issues/257)
+* [Add `reinstall` command #256](https://github.com/pipxproject/pipx/issues/256)
+* 
 
 # Bugs (General)
 * [Once system python and pipx upgraded, cannot install new app if some previous old shared_venv existed #294](https://github.com/pipxproject/pipx/issues/294)
