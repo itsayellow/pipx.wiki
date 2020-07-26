@@ -16,3 +16,6 @@ Welcome to the itsayellow's pipx wiki!
 * [PEP 440 -- Version Identification and Dependency Specification](https://www.python.org/dev/peps/pep-0440/)
   * [VCS-based Version Labels](https://www.python.org/dev/peps/pep-0440/#dvcs-based-version-labels)
 * [PEP 508 -- Dependency specification for Python Software Packages](https://www.python.org/dev/peps/pep-0508/)
+* Github Workflows
+  * [Using Python with GitHub Actions](https://docs.github.com/en/actions/language-and-framework-guides/using-python-with-github-actions)
+  * [Caching dependencies to speed up workflows](https://docs.github.com/en/actions/configuring-and-managing-workflows/caching-dependencies-to-speed-up-workflows)
