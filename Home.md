@@ -19,3 +19,5 @@ Welcome to the itsayellow's pipx wiki!
 * Github Workflows
   * [Using Python with GitHub Actions](https://docs.github.com/en/actions/language-and-framework-guides/using-python-with-github-actions)
   * [Caching dependencies to speed up workflows](https://docs.github.com/en/actions/configuring-and-managing-workflows/caching-dependencies-to-speed-up-workflows)
+    * https://github.com/actions/cache
+    * [Python - pip (examples)](https://github.com/actions/cache/blob/master/examples.md#python---pip)
