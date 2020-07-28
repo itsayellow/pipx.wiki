@@ -27,6 +27,6 @@ Welcome to the itsayellow's pipx wiki!
  * [Caching dependencies to speed up workflows](https://docs.github.com/en/actions/configuring-and-managing-workflows/caching-dependencies-to-speed-up-workflows)
    * https://github.com/actions/cache
    * [Python - pip (examples)](https://github.com/actions/cache/blob/master/examples.md#python---pip)
- * Deploy Documentation
+ * Docs Deploy Documentation
    * https://github.com/mhausenblas/mkdocs-deploy-gh-pages
     * https://github.com/peaceiris/actions-gh-pages
