@@ -1,7 +1,6 @@
 Welcome to the itsayellow's pipx wiki!
 
 # Bugs (Actionable)
-* [Installing VCS URL should not use `--editable` option #438](https://github.com/pipxproject/pipx/issues/438)
 * [Log Exceptions, Errors to file with traceback info #274](https://github.com/pipxproject/pipx/issues/274)
 * ['reinstall-all' should also reinstall shared libraries #424](https://github.com/pipxproject/pipx/issues/424)
 * [Testing: fixture to temporarily add certain utilities to binary path #303](https://github.com/pipxproject/pipx/issues/303)
