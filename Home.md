@@ -23,6 +23,7 @@ Welcome to the itsayellow's pipx wiki!
 * [PEP 508 -- Dependency specification for Python Software Packages](https://www.python.org/dev/peps/pep-0508/)
 
 ## Github Workflows
+* [Workflow syntax for GitHub Actions (Reference)](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions)
 * [Authenticating with the GITHUB_TOKEN](https://docs.github.com/en/actions/configuring-and-managing-workflows/authenticating-with-the-github_token)
 * [Using Python with GitHub Actions](https://docs.github.com/en/actions/language-and-framework-guides/using-python-with-github-actions)
 * [Caching dependencies to speed up workflows](https://docs.github.com/en/actions/configuring-and-managing-workflows/caching-dependencies-to-speed-up-workflows)
