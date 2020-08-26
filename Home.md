@@ -12,6 +12,7 @@ Welcome to the itsayellow's pipx wiki!
 * [Uninstall injected package #67](https://github.com/pipxproject/pipx/issues/67)
 
 # Bugs (General)
+* [Authenticating with the GITHUB_TOKEN](https://docs.github.com/en/actions/configuring-and-managing-workflows/authenticating-with-the-github_token)
 * [Once system python and pipx upgraded, cannot install new app if some previous old shared_venv existed #294](https://github.com/pipxproject/pipx/issues/294)
 * [pipx upgrade with a URL #356](https://github.com/pipxproject/pipx/issues/356)
 
