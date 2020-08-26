@@ -12,20 +12,22 @@ Welcome to the itsayellow's pipx wiki!
 * [Uninstall injected package #67](https://github.com/pipxproject/pipx/issues/67)
 
 # Bugs (General)
-* [Authenticating with the GITHUB_TOKEN](https://docs.github.com/en/actions/configuring-and-managing-workflows/authenticating-with-the-github_token)
+
 * [Once system python and pipx upgraded, cannot install new app if some previous old shared_venv existed #294](https://github.com/pipxproject/pipx/issues/294)
 * [pipx upgrade with a URL #356](https://github.com/pipxproject/pipx/issues/356)
 
 # General Info
 ## PEPs
 * [PEP 440 -- Version Identification and Dependency Specification](https://www.python.org/dev/peps/pep-0440/)
-  * [VCS-based Version Labels](https://www.python.org/dev/peps/pep-0440/#dvcs-based-version-labels)
+* [VCS-based Version Labels](https://www.python.org/dev/peps/pep-0440/#dvcs-based-version-labels)
 * [PEP 508 -- Dependency specification for Python Software Packages](https://www.python.org/dev/peps/pep-0508/)
+
 ## Github Workflows
- * [Using Python with GitHub Actions](https://docs.github.com/en/actions/language-and-framework-guides/using-python-with-github-actions)
- * [Caching dependencies to speed up workflows](https://docs.github.com/en/actions/configuring-and-managing-workflows/caching-dependencies-to-speed-up-workflows)
-   * https://github.com/actions/cache
-   * [Python - pip (examples)](https://github.com/actions/cache/blob/master/examples.md#python---pip)
- * Docs Deploy Documentation
-   * https://github.com/mhausenblas/mkdocs-deploy-gh-pages
-    * https://github.com/peaceiris/actions-gh-pages
+* [Authenticating with the GITHUB_TOKEN](https://docs.github.com/en/actions/configuring-and-managing-workflows/authenticating-with-the-github_token)
+* [Using Python with GitHub Actions](https://docs.github.com/en/actions/language-and-framework-guides/using-python-with-github-actions)
+* [Caching dependencies to speed up workflows](https://docs.github.com/en/actions/configuring-and-managing-workflows/caching-dependencies-to-speed-up-workflows)
+  * https://github.com/actions/cache
+  * [Python - pip (examples)](https://github.com/actions/cache/blob/master/examples.md#python---pip)
+* Docs Deploy Documentation
+  * https://github.com/mhausenblas/mkdocs-deploy-gh-pages
+  * https://github.com/peaceiris/actions-gh-pages
