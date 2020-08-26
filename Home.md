@@ -17,6 +17,8 @@ Welcome to the itsayellow's pipx wiki!
 * [pipx upgrade with a URL #356](https://github.com/pipxproject/pipx/issues/356)
 
 # General Info
+## Github General
+* [Basic writing and formatting syntax (Github-flavored Markdown)](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
 ## PEPs
 * [PEP 440 -- Version Identification and Dependency Specification](https://www.python.org/dev/peps/pep-0440/)
 * [VCS-based Version Labels](https://www.python.org/dev/peps/pep-0440/#dvcs-based-version-labels)
