@@ -32,6 +32,7 @@ Welcome to the itsayellow's pipx wiki!
   * [Python - pip (examples)](https://github.com/actions/cache/blob/master/examples.md#python---pip)
 * Manual Trigger `workflow_dispatch`
   * [GitHub Actions: Manual triggers with workflow_dispatch (blog)](https://github.blog/changelog/2020-07-06-github-actions-manual-triggers-with-workflow_dispatch/)
+  * [Who can manually trigger a workflow using workflow_dispatch](https://github.community/t/who-can-manually-trigger-a-workflow-using-workflow-dispatch/128592)
 * Docs Deploy Documentation
   * https://github.com/mhausenblas/mkdocs-deploy-gh-pages
   * https://github.com/peaceiris/actions-gh-pages
