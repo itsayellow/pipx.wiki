@@ -1,6 +1,7 @@
 Welcome to the itsayellow's pipx wiki!
 
 # Bugs (Actionable)
+* [Suggest solution to missing python interpreters #493](https://github.com/pipxproject/pipx/issues/493)
 * [Can't install non-PyPI package which requires system site packages #495](https://github.com/pipxproject/pipx/issues/495)
 * [pipx upgrade exit codes should follow convention and indicate failure #497](https://github.com/pipxproject/pipx/issues/497)
 * [Log Exceptions, Errors to file with traceback info #274](https://github.com/pipxproject/pipx/issues/274)
