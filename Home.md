@@ -1,6 +1,8 @@
 Welcome to the itsayellow's pipx wiki!
 
 # Bugs (Actionable)
+* [Can't install non-PyPI package which requires system site packages #495](https://github.com/pipxproject/pipx/issues/495)
+* pipx upgrade exit codes should follow convention and indicate failure #497](https://github.com/pipxproject/pipx/issues/497)
 * [Log Exceptions, Errors to file with traceback info #274](https://github.com/pipxproject/pipx/issues/274)
 * ['reinstall-all' should also reinstall shared libraries #424](https://github.com/pipxproject/pipx/issues/424)
 * [Testing: fixture to temporarily add certain utilities to binary path #303](https://github.com/pipxproject/pipx/issues/303)
@@ -8,7 +10,6 @@ Welcome to the itsayellow's pipx wiki!
 * [Uninstall injected package #67](https://github.com/pipxproject/pipx/issues/67)
 * [add isort to lint tests #257](https://github.com/pipxproject/pipx/issues/257)
 * [Add `reinstall` command #256](https://github.com/pipxproject/pipx/issues/256)
-* [Uninstall injected package #67](https://github.com/pipxproject/pipx/issues/67)
 
 # Bugs (General)
 
