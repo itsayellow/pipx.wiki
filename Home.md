@@ -8,7 +8,6 @@ Welcome to the itsayellow's pipx wiki!
 * [Testing: fixture to temporarily add certain utilities to binary path #303](https://github.com/pipxproject/pipx/issues/303)
 * [`pipx run` crashes if .cache venv has link to non-existent python interpreter #449](https://github.com/pipxproject/pipx/issues/449)
 * [Uninstall injected package #67](https://github.com/pipxproject/pipx/issues/67)
-* [add isort to lint tests #257](https://github.com/pipxproject/pipx/issues/257)
 * [Add `reinstall` command #256](https://github.com/pipxproject/pipx/issues/256)
 
 # Bugs (General)
