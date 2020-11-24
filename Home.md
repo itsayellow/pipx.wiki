@@ -1,9 +1,6 @@
 Welcome to the itsayellow's pipx wiki!
 
 # Bugs (Actionable)
-* [Possible race condition: venv upgrading shared libraries from multiprocessing processes #558](https://github.com/pipxproject/pipx/issues/558)
-* [Suggest solution to missing python interpreters #493](https://github.com/pipxproject/pipx/issues/493)
-* [pipx upgrade exit codes should follow convention and indicate failure #497](https://github.com/pipxproject/pipx/issues/497)
 * [Log Exceptions, Errors to file with traceback info #274](https://github.com/pipxproject/pipx/issues/274)
 * [Testing: fixture to temporarily add certain utilities to binary path #303](https://github.com/pipxproject/pipx/issues/303)
 * [`pipx run` crashes if .cache venv has link to non-existent python interpreter #449](https://github.com/pipxproject/pipx/issues/449)
