@@ -1,7 +1,6 @@
 Welcome to the itsayellow's pipx wiki!
 
 # Bugs (Actionable)
-* [Log Exceptions, Errors to file with traceback info #274](https://github.com/pipxproject/pipx/issues/274)
 * [Testing: fixture to temporarily add certain utilities to binary path #303](https://github.com/pipxproject/pipx/issues/303)
 * [`pipx run` crashes if .cache venv has link to non-existent python interpreter #449](https://github.com/pipxproject/pipx/issues/449)
 * [Uninstall injected package #67](https://github.com/pipxproject/pipx/issues/67)
@@ -19,7 +18,7 @@ Welcome to the itsayellow's pipx wiki!
   * [VCS-based Version Labels](https://www.python.org/dev/peps/pep-0440/#dvcs-based-version-labels)
 * [PEP 508 -- Dependency specification for Python Software Packages](https://www.python.org/dev/peps/pep-0508/)
 * [PEP 517 -- A build-system independent format for source trees](https://www.python.org/dev/peps/pep-0517/)
-
+* [PEP 621 -- Storing project metadata in pyproject.toml](https://www.python.org/dev/peps/pep-0621/)
 ## Github Workflows
 * [Workflow syntax for GitHub Actions (Reference)](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions)
 * [Authenticating with the GITHUB_TOKEN](https://docs.github.com/en/actions/configuring-and-managing-workflows/authenticating-with-the-github_token)
